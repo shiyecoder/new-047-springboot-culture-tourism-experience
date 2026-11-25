@@ -1,0 +1,29 @@
+{
+  "no": "047",
+  "lane": 3,
+  "name": "基于SpringBoot+Vue的茶文化旅游体验与茶园认养系统",
+  "startedAt": "2026-11-02",
+  "ports": { "backend": 8082, "frontend": 5172 },
+  "db": "new_047",
+  "stages": {
+    "design": "done",
+    "build": "done",
+    "verify": "done",
+    "record": "done"
+  },
+  "counts": {
+    "tables": 14,
+    "endpoints": 93,
+    "views": 28,
+    "seedImages": 28,
+    "shots": 32,
+    "videoSeconds": 212
+  },
+  "notes": [
+    "11:12~11:36 收尾轮：5172 重跑 30 页体检（0 控制台错误 / 0 破图）+ smoke_flow 全 PASS，随后重录演示视频",
+    "修 3 处只在录屏里才看得见的问题：门户个人中心补 margin:auto 居中；MyLogs 的 loading 初值改 true，防首帧闪「暂无数据」；AdminLayout 待办胶囊等 statLoaded 后再渲染",
+    "record.mjs 改为 router.push 站内跳转（main.js 在 DEV 下挂 window.__router），整页白屏从 7 处降到 0 处",
+    "交付前重导 sql/init.sql：farm_log 115 / adoption 20 / booking 23 / delivery 28，体检与冒烟写入的临时行已清除",
+    "demo.mp4 = 3 分 32 秒 / 1920×1080 / 30fps / H.264 / 无音轨 / 15.4MB"
+  ]
+}

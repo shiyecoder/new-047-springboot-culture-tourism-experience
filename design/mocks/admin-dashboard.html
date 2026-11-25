@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>茶山纪 · 运营看板</title>
+<link rel="stylesheet" href="mock.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><div class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><use href="icons.svg#i-leaf"/></svg></div>
+      <div><b>茶山纪</b><small>茶园运营 · 认养与体验</small></div></div>
+    <nav class="nav">
+      <a class="item on" href="admin-dashboard.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-dashboard"/></svg><span>运营看板</span></a>
+      <a class="item" href="admin-plots.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-plot"/></svg><span>地块管理</span></a>
+      <a class="item" href="admin-adoptions.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-adopt"/></svg><span>认养订单</span><i class="badge">7</i></a>
+      <div class="grp">茶园作业</div>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-farm"/></svg><span>农事记录</span></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-delivery"/></svg><span>寄送管理</span><i class="badge">4</i></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-course"/></svg><span>体验课程</span></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-booking"/></svg><span>预约核销</span></a>
+      <div class="grp">系统</div>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-user"/></svg><span>账号管理</span></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-role"/></svg><span>角色管理</span></a>
+    </nav>
+    <div class="me"><div style="width:32px;height:32px;border-radius:50%;background:#B4763A"></div>
+      <div><b>陈茶生</b><small>茶园运营</small></div></div>
+  </aside>
+  <div class="main">
+    <header class="top"><h1>运营看板</h1><span class="crumb">/ 茶园运营工作台</span><div class="sp"></div>
+      <div class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-bell"/></svg><span>今日 2 场体验 · 4 单待寄</span></div>
+      <div class="today">2026-11-02 周一</div></header>
+    <div class="content">
+      <div class="row kpi-row">
+        <div class="stat"><div class="k">在认养地块</div><div class="v mono">86</div><div class="d">共 120 块 · 利用率 72%</div></div>
+        <div class="stat g"><div class="k">本季认养收入</div><div class="v mono">¥186,400</div><div class="d">环比 +12.4%</div></div>
+        <div class="stat o"><div class="k">待寄茶叶</div><div class="v mono">4</div><div class="d">明前批次 · 2 单超 3 天</div></div>
+        <div class="stat b"><div class="k">今日预约</div><div class="v mono">2 场 / 26 人</div><div class="d">待核销 2 场</div></div>
+        <div class="stat c"><div class="k">30 天内到期</div><div class="v mono">7</div><div class="d">需推送续费</div></div>
+        <div class="stat"><div class="k">农事记录覆盖</div><div class="v mono">93%</div><div class="d">本月 11 块不足 2 条</div></div>
+      </div>
+      <div class="row grid3">
+        <div class="card"><div class="card-h"><h2>近 6 月认养金额</h2><div class="sp"></div><span class="muted" style="font-size:12px">元</span></div>
+          <div class="bars"><i style="height:42%"></i><i style="height:56%"></i><i class="a" style="height:48%"></i><i style="height:72%"></i><i style="height:88%"></i><i class="a" style="height:100%"></i></div></div>
+        <div class="card"><div class="card-h"><h2>套餐认养占比</h2></div>
+          <div style="display:flex;align-items:center;gap:18px"><div class="donut"><b>86</b></div>
+            <div class="legend"><div><i style="background:#2F5D3A"></i>一垄知春 42%</div><div><i style="background:#B4763A"></i>半亩茶山 26%</div><div><i style="background:#4A6E7E"></i>一亩私享 18%</div><div><i style="background:#8C5A4A"></i>企业定制 14%</div></div></div></div>
+        <div class="card"><div class="card-h"><h2>农事节点完成度</h2></div>
+          <div class="bars"><i style="height:96%"></i><i class="a" style="height:78%"></i><i style="height:64%"></i><i class="a" style="height:52%"></i></div>
+          <div class="muted" style="font-size:12px;margin-top:6px">施肥 · 修剪 · 采摘 · 制茶</div></div>
+      </div>
+      <div class="row grid3" style="margin-top:12px">
+        <div class="card"><div class="card-h"><h2>采茶季预约趋势</h2></div>
+          <div class="bars"><i style="height:30%"></i><i style="height:44%"></i><i style="height:58%"></i><i class="a" style="height:76%"></i><i style="height:92%"></i><i style="height:68%"></i></div></div>
+        <div class="card"><div class="card-h"><h2>寄送批次</h2></div>
+          <div class="legend" style="gap:12px"><div><i style="background:#2F5D3A"></i>明前 · 32 单 · 已签收 28</div><div><i style="background:#B4763A"></i>雨前 · 18 单 · 已寄 12</div><div><i style="background:#4A6E7E"></i>谷雨 · 6 单 · 待寄 4</div></div></div>
+        <div class="card"><div class="card-h"><h2>各地块认养状态</h2></div>
+          <div class="bars"><i style="height:88%"></i><i class="a" style="height:62%"></i><i style="height:74%"></i><i style="height:50%"></i><i class="a" style="height:40%"></i></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

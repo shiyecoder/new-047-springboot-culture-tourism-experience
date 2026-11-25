@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>茶山纪 · 茶农工作台</title><link rel="stylesheet" href="mock.css"></head>
+<body>
+<div class="shell">
+  <aside class="side farmer">
+    <div class="brand"><div class="logo" style="background:#B4763A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><use href="icons.svg#i-farm"/></svg></div><div><b>茶农工作台</b><small>周阿福 · 东坡一垄</small></div></div>
+    <nav class="nav">
+      <a class="item on" href="farmer-workbench.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-dashboard"/></svg><span>今日工作台</span></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-plot"/></svg><span>我的地块</span></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-farm"/></svg><span>农事记录</span><i class="badge">11</i></a>
+      <a class="item" href="#"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-tea"/></svg><span>采制进度</span></a>
+      <a class="item" href="portal-home.html"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-home"/></svg><span>门户首页</span></a>
+    </nav>
+    <div class="me"><div style="width:32px;height:32px;border-radius:50%;background:#B4763A"></div><div><b>周阿福</b><small>茶农 · 东坡一垄</small></div></div>
+  </aside>
+  <div class="main">
+    <header class="top"><h1>今日工作台</h1><span class="crumb">/ 茶农工作台</span><div class="sp"></div>
+      <div class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><use href="icons.svg#i-bell"/></svg><span>3 块地本月记录不足</span></div>
+      <div class="today">2026-11-02 周一</div></header>
+    <div class="content">
+      <div class="row kpi-row" style="grid-template-columns:repeat(4,1fr)">
+        <div class="stat"><div class="k">我负责地块</div><div class="v mono">18</div><div class="d">东坡一垄 12 · 南坡 6</div></div>
+        <div class="stat o"><div class="k">待上传农事</div><div class="v mono">3</div><div class="d">本月不足 2 条</div></div>
+        <div class="stat b"><div class="k">本月已记录</div><div class="v mono">27 条</div><div class="d">含 9 张现场照片</div></div>
+        <div class="stat g"><div class="k">待采摘地块</div><div class="v mono">5</div><div class="d">明前批次</div></div>
+      </div>
+      <div class="row grid2" style="margin-top:12px">
+        <div class="card">
+          <div class="card-h"><h2>待补记录的地块</h2><div class="sp"></div><span class="muted" style="font-size:12px">规则：每块每月 ≥ 2 条</span></div>
+          <table>
+            <thead><tr><th>地块</th><th>品种</th><th>本月记录</th><th>最近一条</th><th style="width:110px">操作</th></tr></thead>
+            <tbody>
+              <tr><td class="mono">TC-A-013</td><td>龙井 43</td><td><span class="tag c">0 条</span></td><td class="muted">10-28 修剪</td><td><button class="btn sm">上传记录</button></td></tr>
+              <tr><td class="mono">TC-A-018</td><td>龙井 43</td><td><span class="tag c">1 条</span></td><td class="muted">11-01 施肥</td><td><button class="btn sm">上传记录</button></td></tr>
+              <tr><td class="mono">TC-A-021</td><td>龙井 43</td><td><span class="tag c">1 条</span></td><td class="muted">11-02 修剪</td><td><button class="btn sm">上传记录</button></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div class="card-h"><h2>最近上传</h2><div class="sp"></div><button class="btn action">+ 上传农事记录</button></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div><img src="../../uploads/seed/farm/01.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px"><div style="font-size:13px;margin-top:6px">TC-A-012 · 采摘</div><div class="muted" style="font-size:12px">11-01 · 一芽一叶，今日采 12 斤</div></div>
+            <div><img src="../../uploads/seed/farm/02.jpg" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px"><div style="font-size:13px;margin-top:6px">TC-B-007 · 施肥</div><div class="muted" style="font-size:12px">10-30 · 菜籽饼肥，每株 200g</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
